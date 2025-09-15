@@ -3,6 +3,7 @@
 🚀 **Software Engineer | Front-End Specialist | React | Django**
 
 As a Software Engineer with over **5 years of experience**, I specialize in building intuitive and responsive web applications that enhance user experience and drive engagement.  
+Currently, I’m working **remotely with Gallopade** on a Learning Management System, and I previously contributed to major projects at **Enigmatix**.  
 I focus on **modern frameworks** like React, Next.js, and Django, and I’m passionate about **performance optimization, accessibility, and mentoring developers**.  
 
 ---
@@ -25,26 +26,41 @@ I focus on **modern frameworks** like React, Next.js, and Django, and I’m pass
 
 ---
 
+## 💼 Experience
+
+- **Gallopade (Remote) | Software Engineer | April 2024 – Present**  
+  🔹 Building and optimizing a **Learning Management System** with React, MUI, and RTK Query.  
+  🔹 Ensuring UI consistency with Storybook and improving site performance.  
+
+- **Enigmatix | Full-Stack Engineer | Aug 2022 – Mar 2024**  
+  🔹 Developed security-related platforms using React, Redux, Django, and micro-services.  
+  🔹 Improved app performance by 20% and created reusable UI components.  
+
+- **Enigmatix | Front-End Engineer | Jan 2022 – Jul 2022**  
+  🔹 Implemented SEO-friendly Next.js apps for e-commerce, improving engagement by 30%.  
+
+- **Enigmatix | Front-End Developer | Jun 2021 – Jan 2022**  
+  🔹 Led UI development of ERP software with React, Ant Design, and Mobx.  
+
+---
+
 ## 🚀 Featured Projects
 
-- **Learning Management System (React | RTK Query | Micro-Frontend)**  
-  🔹 Built and optimized new features for a React-based LMS, ensuring real-time updates and consistent UI with Storybook.  
+- **[Learning Management System](https://demo.gallopade.com/signin)** (React | RTK Query | Micro-Frontend)  
+  🔹 Built and optimized features for teachers & students, ensured real-time updates, and improved UI consistency.  
 
-- **Security Platform (React | Redux | Django | Micro-Services)**  
-  🔹 Improved app performance by 20%, developed reusable components, and collaborated with cross-functional teams.  
+- **[Security Platform](https://www.mimecast.com/products/our-platform/)** (React | Redux | Django | Micro-Services)  
+  🔹 Developed scalable applications, built reusable components, and boosted performance by 20%.  
 
-- **E-Commerce SEO Platform (Next.js | Tailwind CSS)**  
-  🔹 Enhanced SEO and mobile responsiveness, resulting in a 30% increase in user engagement.  
-
-- **ERP System (React | Ant Design | Mobx)**  
-  🔹 Designed and developed ERP UI, improving efficiency and user experience.  
+- **[ERP System](https://www.oms.enigmatix.co/login)** (React | Ant Design | Mobx)  
+  🔹 Designed and developed ERP UI, improving usability and efficiency for enterprise workflows.  
 
 ---
 
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=MohammadAqibMalik&show_icons=true&theme=radical)
-![GitHub Streak](https://streak-stats.demolab.com?user=MohammadAqibMalik&theme=radical&hide_border=false)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=MohammadAqibMalik&show_icons=true&theme=radical)  
+![GitHub Streak](https://streak-stats.demolab.com?user=MohammadAqibMalik&theme=radical&hide_border=false)  
 
 ---
 
