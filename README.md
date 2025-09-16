@@ -57,13 +57,6 @@ I focus on **modern frameworks** like React, Next.js, and Django, and I’m pass
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=MohammadAqibMalik&show_icons=true&theme=radical)  
-![GitHub Streak](https://streak-stats.demolab.com?user=MohammadAqibMalik&theme=radical&hide_border=false)  
-
----
-
 ## 🎓 Education
 
 📖 **Masters of Science in Computer Science (MCS)**  
